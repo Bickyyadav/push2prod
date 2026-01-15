@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Env
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+
+__pycache__/
+*.pyc
+
+node_modules/
+**/node_modules/
+.env
+__pycache__/
+*.pyc
